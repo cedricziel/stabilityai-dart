@@ -23,7 +23,7 @@ jobs:
       # Checkout repository
       - uses: actions/checkout@v7
       # Setup Dart SDK with JWT token
-      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91
       # Minimal package setup and dry run checks.
       - name: Install dependencies
         run: dart pub get
